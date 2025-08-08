@@ -1,0 +1,31 @@
+#container {
+    width: 50%; /* Or a fixed pixel value, e.g., 300px */
+    margin: 0 auto;
+    padding-top: 50px;
+}
+
+.btn {
+  background-color: #4CAF50; /* Green */
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 8px;
+  border: none;
+}
+
+#pick-tails {
+    background-color:cadetblue;
+}
+
+#pick-tails:hover {
+    background-color:darkslateblue;
+}
+
+.btn:hover {
+    background-color:darkgreen
+}
